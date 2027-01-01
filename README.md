@@ -34,6 +34,7 @@ Merged contributions to Microsoft's toolkit for red-teaming generative AI system
 | 6. | [#3983](https://github.com/microsoft/PyRIT/pull/3983) | Made runtime shutdown, live apply, evals fetches and scenario error reporting handle every failure in an exception group | Shutdown still cleans up on mixed cancel/error groups, and every failure in a group is now reported |
 | 7. | [#4038](https://github.com/microsoft/PyRIT/pull/4038) | Made the scenario queue handoff start a queued run when a retry finds the run already saved as IN_PROGRESS with the start time the scheduler gave it. It now compares start times as datetimes, and cancelling a queued run also cancels an IN_PROGRESS row |	Queued scenario runs no longer get stuck IN_PROGRESS with nothing running them after a failed handoff, and cancelling one in that window now works (closes #4036) |
 | 8. | [#4535](https://github.com/microsoft/PyRIT/pull/4535) | Added a loader for AI2's WildJailbreak dataset. By default it loads the 2,000 adversarial harmful prompts, and the large training set can be added if you ask for it | PyRIT users can now test models against real-world jailbreak prompts in one call (closes #4511) |
+| 9. | [#5370](https://github.com/microsoft/PyRIT/pull/5370) | Made strategy event handler failures visible: every failure is logged, and validation, setup and execute failures now stop the run, grouped in an `ExceptionGroup` if several handlers fail | Broken handlers no longer fail silently, and teardown still runs if a pre-teardown handler is cancelled (closes #5369) |
 ---
 
 ### 🚀 Projects
