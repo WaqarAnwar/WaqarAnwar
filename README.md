@@ -75,7 +75,7 @@ Merged contributions to Microsoft's toolkit for red-teaming generative AI system
 
 <div align="center">
 
-⭐ *Open to collaborating on AI security, RAG, and open-source Python.*
+⭐ *Open to collaborating on AI security and Python backend systems.*
 
 </div>
 
